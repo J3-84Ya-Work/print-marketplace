@@ -41,7 +41,7 @@ export default function Navbar() {
                 <Printer size={15} className="text-primary-foreground" strokeWidth={2.2} />
               </div>
               <span className="font-black text-foreground text-[15px] tracking-tight whitespace-nowrap">
-                Print<span className="text-primary"> Exchange</span>
+                Press<span className="text-primary">Mart</span>
               </span>
               <Badge variant="outline" className="text-[9px] py-0 px-1.5 font-bold text-muted-foreground hidden sm:flex">BETA</Badge>
             </Link>
