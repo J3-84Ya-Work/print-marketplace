@@ -1,6 +1,6 @@
 # PressMart: Print Industry Marketplace
 
-**Live demo:** [print-marketplace.vercel.app](https://print-marketplace.vercel.app)
+**Live demo:** [print-marketplace-mu.vercel.app](https://print-marketplace-mu.vercel.app)
 
 A concept marketplace for the printing industry: machines, spares, consumables and dead stock, with verified sellers and AI-assisted search.
 
